@@ -1,0 +1,34 @@
+{
+  "metric": "RMSE on log(SalePrice)",
+  "development_rows": 1168,
+  "holdout_rows": 292,
+  "inner_cv_rmsle": {
+    "elastic_net": 0.13232192965161413,
+    "ridge": 0.1333632797165931,
+    "svr": 0.12919701010728304,
+    "catboost": 0.1282242622117377,
+    "lightgbm": 0.13010203571290158,
+    "xgboost": 0.13007550367769571
+  },
+  "inner_cv_ensemble_rmsle": 0.12554739771230983,
+  "blend_weights": {
+    "elastic_net": 0.02418341901775622,
+    "ridge": 0.0,
+    "svr": 0.3771355778146088,
+    "catboost": 0.351723667213904,
+    "lightgbm": 0.246957335953731,
+    "xgboost": 0.0
+  },
+  "holdout_rmsle": 0.10566763362014275,
+  "elapsed_seconds": 26.2,
+  "test_rows": 1459,
+  "kaggle": {
+    "ref": 59012906,
+    "competition": "house-prices-advanced-regression-techniques",
+    "status": "COMPLETE",
+    "sha256_prefix": "79349f4509",
+    "public_score": "0.12105",
+    "rank": 843,
+    "teams": 4718
+  }
+}
